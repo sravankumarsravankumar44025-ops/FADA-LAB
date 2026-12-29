@@ -1,0 +1,23 @@
+[
+    {
+        "ID": "1",
+        "Name": "Shiva",
+        "Total": 238,
+        "Grade": "B",
+        "Attendance": 85
+    },
+    {
+        "ID": "2",
+        "Name": "Raju",
+        "Total": 223,
+        "Grade": "B",
+        "Attendance": 75
+    },
+    {
+        "ID": "3",
+        "Name": "kiran",
+        "Total": 195,
+        "Grade": "B",
+        "Attendance": 70
+    }
+]
